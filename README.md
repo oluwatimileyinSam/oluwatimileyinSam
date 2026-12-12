@@ -10,7 +10,7 @@ Junior SOC Analyst based in Lagos, Nigeria. I moved into cybersecurity from engi
 
 **Learning:** TryHackMe Cyber Security 101, then SOC Level 1.
 
-**Tools:** Python, Linux, Wireshark, VirusTotal, AbuseIPDB, Microsoft Graph API, Flask, SQLite, Git
+**Tools:** Python, Linux, VirusTotal, AbuseIPDB, Microsoft Graph API, Flask, SQLite, Git
 
 **Open to:** SOC Analyst Tier 1 roles, remote, hybrid or Lagos.
 [LinkedIn](https://linkedin.com/in/oluwatimileyin-fagoyinbo-b08885247)
