@@ -6,10 +6,10 @@ Junior SOC Analyst based in Lagos, Nigeria. I moved into cybersecurity from engi
 
 | Project | What it does | Tests |
 |---|---|---|
-| [Email Threat Analyzer](https://github.com/oluwatimileyinSam/PhishingEmailAnalyzer) | Scores phishing emails and suspicious files, extracts IOCs, tags MITRE T1566, sends Telegram alerts, Flask dashboard. | BADGE_PHISH |
-| [BEC Mailbox Monitor](https://github.com/oluwatimileyinSam/BECMailboxMonitor) | Detects business email compromise: flags risky inbox rules and invoice or payment lures via Microsoft Graph, alerts on Telegram. | BADGE_BEC |
-| [Alert Enrichment Tool](https://github.com/oluwatimileyinSam/AlertEnrichmentTool) | Enriches IPs, domains and file hashes with AbuseIPDB and VirusTotal and gives a triage verdict. | BADGE_ENRICH |
-| [SSH Brute Force Detector](https://github.com/oluwatimileyinSam/SSHBruteForceDetector) | Flags IPs with repeated failed SSH logins in Linux auth logs. | BADGE_SSH |
+| [Email Threat Analyzer](https://github.com/oluwatimileyinSam/PhishingEmailAnalyzer) | Scores phishing emails and suspicious files, extracts IOCs, tags MITRE T1566, sends Telegram alerts, Flask dashboard. | [![tests](https://github.com/oluwatimileyinSam/PhishingEmailAnalyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/oluwatimileyinSam/PhishingEmailAnalyzer/actions/workflows/tests.yml) |
+| [BEC Mailbox Monitor](https://github.com/oluwatimileyinSam/BECMailboxMonitor) | Detects business email compromise: flags risky inbox rules and invoice or payment lures via Microsoft Graph, alerts on Telegram. | [![tests](https://github.com/oluwatimileyinSam/BECMailboxMonitor/actions/workflows/tests.yml/badge.svg)](https://github.com/oluwatimileyinSam/BECMailboxMonitor/actions/workflows/tests.yml) |
+| [Alert Enrichment Tool](https://github.com/oluwatimileyinSam/AlertEnrichmentTool) | Enriches IPs, domains and file hashes with AbuseIPDB and VirusTotal and gives a triage verdict. | [![tests](https://github.com/oluwatimileyinSam/AlertEnrichmentTool/actions/workflows/tests.yml/badge.svg)](https://github.com/oluwatimileyinSam/AlertEnrichmentTool/actions/workflows/tests.yml) |
+| [SSH Brute Force Detector](https://github.com/oluwatimileyinSam/SSHBruteForceDetector) | Flags IPs with repeated failed SSH logins in Linux auth logs. | [![tests](https://github.com/oluwatimileyinSam/SSHBruteForceDetector/actions/workflows/tests.yml/badge.svg)](https://github.com/oluwatimileyinSam/SSHBruteForceDetector/actions/workflows/tests.yml) |
 
 **Training:**
 - TryHackMe Cyber Security 101: completed (Dec 2026)
