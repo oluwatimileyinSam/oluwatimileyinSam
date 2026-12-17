@@ -2,15 +2,20 @@
 
 Junior SOC Analyst based in Lagos, Nigeria. I moved into cybersecurity from engineering diagnostics, where I spent four years reading fault logs and scan data to find root causes. Now I do the same with security logs and alerts.
 
-**What I build:** Python tools for the work a Tier 1 SOC analyst does every day.
+**What I build:** Python tools for the work a Tier 1 SOC analyst does every day. Each repo has unit tests that run on GitHub Actions.
 
-- [Email Threat Analyzer](https://github.com/oluwatimileyinSam/PhishingEmailAnalyzer): scores phishing emails and suspicious files, watches an Outlook mailbox for risky inbox rules, sends Telegram alerts, Flask dashboard.
-- [Alert Enrichment Tool](https://github.com/oluwatimileyinSam/AlertEnrichmentTool): enriches IPs, domains and file hashes with AbuseIPDB and VirusTotal and gives a triage verdict.
-- [SSH Brute Force Detector](https://github.com/oluwatimileyinSam/SSHBruteForceDetector): flags IPs with repeated failed SSH logins in auth logs.
+| Project | What it does | Tests |
+|---|---|---|
+| [Email Threat Analyzer](https://github.com/oluwatimileyinSam/PhishingEmailAnalyzer) | Scores phishing emails and suspicious files, extracts IOCs, tags MITRE T1566, sends Telegram alerts, Flask dashboard. | BADGE_PHISH |
+| [BEC Mailbox Monitor](https://github.com/oluwatimileyinSam/BECMailboxMonitor) | Detects business email compromise: flags risky inbox rules and invoice or payment lures via Microsoft Graph, alerts on Telegram. | BADGE_BEC |
+| [Alert Enrichment Tool](https://github.com/oluwatimileyinSam/AlertEnrichmentTool) | Enriches IPs, domains and file hashes with AbuseIPDB and VirusTotal and gives a triage verdict. | BADGE_ENRICH |
+| [SSH Brute Force Detector](https://github.com/oluwatimileyinSam/SSHBruteForceDetector) | Flags IPs with repeated failed SSH logins in Linux auth logs. | BADGE_SSH |
 
-**Learning:** TryHackMe Cyber Security 101, then SOC Level 1.
+**Training:**
+- TryHackMe Cyber Security 101: completed (Dec 2026)
+- TryHackMe SOC Level 1: in progress
 
-**Tools:** Python, Linux, VirusTotal, AbuseIPDB, Microsoft Graph API, Flask, SQLite, Git
+**Tools:** Python, Linux, Splunk, Elastic, VirusTotal, AbuseIPDB, Microsoft Graph API, Flask, SQLite, Git, GitHub Actions
 
 **Open to:** SOC Analyst Tier 1 roles, remote, hybrid or Lagos.
 [LinkedIn](https://linkedin.com/in/oluwatimileyin-fagoyinbo-b08885247)
